@@ -1,16 +1,16 @@
-# DPG Media Algemeen & Trackers / CDN
-# https://github.com/Augustinuz/DPG-Media-Block/edit/main/blocklist
+# https://github.com/Augustinuz/DPG-Media-Block
 
-*.dpgmedia.net
-*.dpgmedia.cloud
-*.myprivacy.dpgmedia.net
-*.myprivacy.dpgmedia.nl
-*.myprivacy.dpgmedia.be
-*.dpgmedia.nl
-*.dpgmedia.be
+# DPG Media Algemeen & Trackers / CDN
+#*.dpgmedia.net
+#*.dpgmedia.cloud
+#*.myprivacy.dpgmedia.net
+#*.myprivacy.dpgmedia.nl
+#*.myprivacy.dpgmedia.be
+#*.dpgmedia.nl
+#*.dpgmedia.be
 
 # Tech
-*.tweakers.net
+#*.tweakers.net
 *.hardwareinfo.net
 
 # Landelijk Nieuws (NL)
@@ -59,3 +59,29 @@
 *.androidworld.nl
 *.bright.nl
 *.telegraaf.nl
+
+# Reddit blocklist voor Pi-hole
+0.0.0.0 reddit.com
+0.0.0.0 www.reddit.com
+0.0.0.0 old.reddit.com
+0.0.0.0 new.reddit.com
+0.0.0.0 sh.reddit.com
+0.0.0.0 i.reddit.com
+0.0.0.0 m.reddit.com
+0.0.0.0 np.reddit.com
+0.0.0.0 oauth.reddit.com
+0.0.0.0 gateway.reddit.com
+0.0.0.0 gql.reddit.com
+0.0.0.0 events.reddit.com
+0.0.0.0 alb.reddit.com
+0.0.0.0 redd.it
+0.0.0.0 i.redd.it
+0.0.0.0 v.redd.it
+0.0.0.0 preview.redd.it
+0.0.0.0 external-preview.redd.it
+0.0.0.0 redditmedia.com
+0.0.0.0 www.redditmedia.com
+0.0.0.0 i.redditmedia.com
+0.0.0.0 redditstatic.com
+0.0.0.0 www.redditstatic.com
+0.0.0.0 styles.redditmedia.com
