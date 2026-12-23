@@ -21,7 +21,7 @@
 *.parool.nl
 *.rtlnieuws.nl
 *.rtl.nl
-#.nos.nl
+*.nos.nl
 
 # Regionaal Nieuws (NL)
 *.gelderlander.nl
