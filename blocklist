@@ -1,16 +1,16 @@
 # https://github.com/Augustinuz/DPG-Media-Block
 
 # DPG Media Algemeen & Trackers / CDN
-#*.dpgmedia.net
-#*.dpgmedia.cloud
-#*.myprivacy.dpgmedia.net
-#*.myprivacy.dpgmedia.nl
-#*.myprivacy.dpgmedia.be
-#*.dpgmedia.nl
-#*.dpgmedia.be
+*.dpgmedia.net
+*.dpgmedia.cloud
+*.myprivacy.dpgmedia.net
+*.myprivacy.dpgmedia.nl
+*.myprivacy.dpgmedia.be
+*.dpgmedia.nl
+*.dpgmedia.be
 
 # Tech
-#*.tweakers.net
+*.tweakers.net
 *.hardwareinfo.net
 
 # Landelijk Nieuws (NL)
